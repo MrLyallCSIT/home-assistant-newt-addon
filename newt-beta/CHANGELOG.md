@@ -1,5 +1,8 @@
 # Changelog
 
+## 🔹 Version 1.22.0-beta1 - (08.12.2026)
+- Bumped newt to 1.22.0
+
 ## 🔹 Version 1.18.1-beta1 - (02.10.2026)
 - Bumped newt to 1.18.1
 
