@@ -2,17 +2,17 @@
 FROM ghcr.io/hassio-addons/base:14.0.0
 
 # Define the Newt version
-ARG NEWT_VERSION=1.18.1
+ARG NEWT_VERSION=1.22.2
 ENV NEWT_VERSION=${NEWT_VERSION}
 # SHA256 checksums for NEWT_VERSION above. Must be updated together with NEWT_VERSION.
 # Fetch them with:
 #   for a in amd64 arm64 arm32 arm32v6; do printf '%s ' "$a"; \
 #     curl -sL "https://github.com/fosrl/newt/releases/download/${NEWT_VERSION}/newt_linux_$a" \
 #     | sha256sum | cut -d' ' -f1; done
-ARG NEWT_SHA256_AMD64="26deaf4478375b1f7380c4b8be18c8266ab4c476c6d5715972d629a512915832"
-ARG NEWT_SHA256_ARM64="4def626ea3a7c25591e00855c32f5456295a871590571958d28ce470831d9952"
-ARG NEWT_SHA256_ARM32="93b0f5a1f4f6ebe4bc0a326d0c97b30a57d613b286bd6c3d660da7ceace1bb06"
-ARG NEWT_SHA256_ARM32V6="2d33316ec8d8ca8d925c2d36f83556e1a33b6791f198ccbc313b80e73c893508"
+ARG NEWT_SHA256_AMD64="334b44de3c1de86e00317e913c5341c800bb68ff58de91b4cd0f3e732be83b18"
+ARG NEWT_SHA256_ARM64="0213e092b9f9f1df5efd3390a94df3911b5fe987d019ac77a88e0e2aaed9b35c"
+ARG NEWT_SHA256_ARM32="b9417cc0120470da544b836e15d73d8d65c7f90f44399f434f3084255267cb40"
+ARG NEWT_SHA256_ARM32V6="6bbeb62c2961d9b6f4fdf2c271834d558f35e5c8e931bf6f4182f7872dc34e06"
 
 # Enable Newt health file
 ENV HEALTH_FILE=/tmp/healthy
